@@ -1,0 +1,112 @@
+/* General Styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  padding: 1rem;
+  background-color: #333;
+  color: white;
+}
+
+.navbar .navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 56px;
+  width: 215px;
+  height: calc(100vh - 56px);
+  background-color: #333;
+  color: white;
+  padding-top: 1rem;
+  transition: transform 0.3s ease;
+  transform: translateX(-100%);
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar .nav-link {
+  color: white;
+  padding: 1rem;
+  display: block;
+  text-decoration: none;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #818080a9;
+  color: white;
+}
+
+/* Profile Icon and Dropdown */
+.profile-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.profile-icon .btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  min-width: 100px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-content .btn {
+  color: red;
+  padding: 0.5rem;
+  text-align: left;
+  width: 100%;
+}
+
+.dropdown-content .btn:hover {
+  background-color: #f1f1f1;
+}
+
+/* Main Content */
+.content {
+  margin-top: 56px;
+  margin-left: 215px;
+  padding: 2rem;
+  background-color: #f4f4f9;
+  overflow-y: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}

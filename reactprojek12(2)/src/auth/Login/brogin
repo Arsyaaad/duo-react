@@ -1,0 +1,71 @@
+.login-page {
+    background: url('https://wallpapers-clan.com/wp-content/uploads/2024/04/miles-morales-black-gif-preview-desktop-wallpaper.gif')  no-repeat center center fixed;
+    background-size: cover;
+    height: 120vh; /* Agar background memenuhi seluruh tinggi layar */
+    width: 100vw;  /* Memastikan lebar 100% layar */
+    margin: 0;     /* Menghilangkan margin yang tidak perlu */
+    padding: 0;    /* Menghilangkan pad*/
+}
+/* Menambahkan style untuk container card login */
+.card {
+    background: rgba(255, 255, 255, 0.2); /* Transparansi pada background card */
+    backdrop-filter: blur(10px); /* Efek blur pada background */
+    border-radius: 10px;  /* Membuat sudut card membulat */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Shadow untuk card */
+    padding: 20px;
+}
+
+.card-body {
+    color: white; /* Warna teks dalam card */
+}
+
+h4.fw-bold {
+    text-align: center; /* Agar judul login berada di tengah */
+    color: white; /* Mengubah warna teks header */
+}
+
+.btn-primary {
+    background: rgba(255, 255, 255, 0.2); /* Warna biru default tombol */
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transisi halus pada hover */
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* Warna biru gelap saat hover */
+}
+
+/* Style untuk link register */
+a {
+    color: #ffffff; /* Mengubah warna link menjadi putih */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline; /* Menambahkan underline saat di-hover */
+}
+
+/* Mengatur alert untuk pesan error */
+.alert {
+    background-color: rgba(255, 0, 0, 0.2); /* Transparansi merah untuk alert */
+    color: white; /* Warna teks di alert */
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Form styling */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.9); /* Sedikit transparan di input */
+    color: #000; /* Warna teks hitam dalam input */
+    border: none;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+h1 {
+    color: rgba(255, 255, 255, 0.2);
+    padding-top: 25vh;            /* Menurunkan teks 25% dari tinggi viewport */
+    text-align: center;
+}
+
